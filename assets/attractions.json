@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Eiffel Tower",
+    "latitude": 48.8584,
+    "longitude": 2.2945
+  },
+  {
+    "id": 2,
+    "name": "Great Wall of China",
+    "latitude": 40.4319,
+    "longitude": 116.5704
+  },
+  {
+    "id": 3,
+    "name": "Statue of Liberty",
+    "latitude": 40.6892,
+    "longitude": -74.0445
+  },
+  {
+    "id": 4,
+    "name": "Sydney Opera House",
+    "latitude": -33.8568,
+    "longitude": 151.2153
+  },
+  {
+    "id": 5,
+    "name": "Machu Picchu",
+    "latitude": -13.1631,
+    "longitude": -72.5450
+  },
+  {
+    "id": 6,
+    "name": "Taj Mahal",
+    "latitude": 27.1751,
+    "longitude": 78.0421
+  },
+  {
+    "id": 7,
+    "name": "Christ the Redeemer",
+    "latitude": -22.9519,
+    "longitude": -43.2105
+  },
+  {
+    "id": 8,
+    "name": "Colosseum",
+    "latitude": 41.8902,
+    "longitude": 12.4922
+  },
+  {
+    "id": 9,
+    "name": "Santorini",
+    "latitude": 36.3932,
+    "longitude": 25.4615
+  },
+  {
+    "id": 10,
+    "name": "Niagara Falls",
+    "latitude": 43.0962,
+    "longitude": -79.0377
+  }
+]
